@@ -1,0 +1,30 @@
+{
+  "series": "EDITORIAL CARDS",
+  "signature": "zia",
+  "signature_svg": "zia-signature-smooth.svg",
+  "cards": [
+    {
+      "id": "custom-svg-example",
+      "title": "好提示词不用背，\n交代三件事就行",
+      "corner_svg": "assets/corner-svgs/art-003.svg",
+      "body": "把现有材料、明确限制和目标格式一次说清，换任何 AI 都能直接出结果。\n\n支持 custom_svg 原创矢量图、embed_image 漫画/图片嵌框与 21 种语义页脚图标。",
+      "footer": "材料 + 限制 + 格式",
+      "illustration": {
+        "kind": "custom_svg",
+        "width": 980,
+        "height": 540,
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 980 540\" width=\"980\" height=\"540\"><rect x=\"24\" y=\"40\" width=\"280\" height=\"210\" rx=\"26\" fill=\"#f8f5ee\" stroke=\"#141414\" stroke-width=\"4.5\"/><rect x=\"350\" y=\"40\" width=\"280\" height=\"210\" rx=\"26\" fill=\"#f9d7c5\" stroke=\"#141414\" stroke-width=\"5\"/><rect x=\"676\" y=\"40\" width=\"280\" height=\"210\" rx=\"26\" fill=\"#ccdccd\" stroke=\"#141414\" stroke-width=\"4.5\"/><path d=\"M 490 250 L 490 326\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\"/><path d=\"M 472 308 L 490 330 L 508 308\" fill=\"none\" stroke=\"#141414\" stroke-width=\"5.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"110\" y=\"346\" width=\"760\" height=\"130\" rx=\"28\" fill=\"#141414\"/></svg>",
+        "texts": [
+          {"x": 164, "y": 115, "text": "① 现有材料", "role": "bold", "size": 30, "color": "ink"},
+          {"x": 164, "y": 175, "text": "笔记 / 账单 / 图片", "role": "regular", "size": 24, "color": "sec"},
+          {"x": 490, "y": 115, "text": "② 明确限制", "role": "bold", "size": 30, "color": "ink"},
+          {"x": 490, "y": 175, "text": "预算 / 时间 / 边界", "role": "regular", "size": 24, "color": "sec"},
+          {"x": 816, "y": 115, "text": "③ 指定格式", "role": "bold", "size": 30, "color": "ink"},
+          {"x": 816, "y": 175, "text": "表格 / 清单 / 对比", "role": "regular", "size": 24, "color": "sec"},
+          {"x": 490, "y": 411, "text": "一图一核心关系 · 跨平台零配置渲染", "role": "bold", "size": 30, "color": "peach"}
+        ]
+      },
+      "icon": "spark"
+    }
+  ]
+}
