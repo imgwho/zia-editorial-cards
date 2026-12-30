@@ -2,6 +2,9 @@
 
 Warm, magazine-grade **3:4 editorial explainer cards** (`1200×1600`) for AI Agents, 小红书 (Xiaohongshu), and technical notes — powered by deterministic Python rendering (`Pillow` + `resvg-py`).
 
+- **Live Showcase**: [zia-editorial-cards.vercel.app](https://web-nine-beryl-1ehgx1rutc.vercel.app)
+- **GitHub Repo**: [github.com/imgwho/zia-editorial-cards](https://github.com/imgwho/zia-editorial-cards)
+
 ## Showcase Examples
 
 | `embed_image` · 漫画嵌入标准框 | `custom_svg` · 虚拟小镇地图 | `custom_svg` · 满意度恢复折线 |
